@@ -1,23 +1,20 @@
 # 🚀 Project Highlights
 
 ## ✨ Key Features
-- 🏠 **Modern Landing Page** — стильный дизайн с градиентами и изображениями
-- 🔐 **Secure Authentication** через Clerk (Google, GitHub, Email & Password)
-- 🔑 **Email Verification** с 6‑значным кодом
-- 📅 **Appointment Booking System** для записи на приём
-- 🦷 **3‑Step Booking Flow**: выбор стоматолога → услуга и время → подтверждение
-- 📩 **Automated Email Notifications** для бронирований (с возможностью повторной отправки)
-- 📊 **Admin Dashboard** для управления записями
-- 🗣️ **AI Voice Agent** на базе Vapi (доступно в Pro‑планах)
-- 💳 **Subscription Payments** через Clerk (бесплатный + 2 платных тарифа)
-- 🧾 **Automatic Invoices** по email
-- 💸 **Smart Subscription Upgrades** — платёж только за разницу при апгрейде
-- 📂 **PostgreSQL Database** для хранения данных
-- 🎨 **Modern Styling** с Tailwind CSS и Shadcn
-- ⚡ **Efficient Data Fetching** с TanStack Query
-- 🤖 **CodeRabbit Integration** для оптимизации Pull Requests
-- 🧑‍💻 **Git & GitHub Workflow** (ветки, PR, слияния)
-- 🚀 **Deployment on Sevalla** — удобный и бесплатный для старта хостинг
-
-
-
+- 🏠 **Modern Landing Page** — stylish design with gradients and images
+- 🔐 **Secure Authentication** via Clerk (Google, GitHub, Email & Password)
+- 🔑 **Email Verification** with 6‑digit code
+- 📅 **Appointment Booking System** for scheduling visits
+- 🦷 **3‑Step Booking Flow**: Dentist → Service & Time → Confirmation
+- 📩 **Automated Email Notifications** for bookings (with resend option)
+- 📊 **Admin Dashboard** for managing appointments
+- 🗣️ **AI Voice Agent** powered by Vapi (available in Pro plans)
+- 💳 **Subscription Payments** with Clerk (Free + 2 Paid Plans)
+- 🧾 **Automatic Invoices** sent via email
+- 💸 **Smart Subscription Upgrades** — pay only the difference when upgrading
+- 📂 **PostgreSQL Database** for data persistence
+- 🎨 **Modern Styling** with Tailwind CSS and Shadcn
+- ⚡ **Efficient Data Fetching** using TanStack Query
+- 🤖 **CodeRabbit Integration** for PR optimization
+- 🧑‍💻 **Git & GitHub Workflow** (branches, PRs, merges)
+- 🚀 **Deployment on Sevalla** — beginner‑friendly free‑tier hosting
